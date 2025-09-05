@@ -5,7 +5,7 @@ from collections import defaultdict
 
 class GraphEquationDetector:
     def __init__(self):
-        # HuskyLens 연결 (USB 카메라로 연결)
+        # HuskyLens 연결
         self.cap = cv2.VideoCapture(0)  # 0번 카메라 (HuskyLens)
         
         # 색상 범위 정의 (HSV 색공간)
